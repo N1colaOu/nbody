@@ -1,5 +1,4 @@
 # 2D N-Body Gravitational Simulator
->>>>>>> opengl
 
 A 2D N-body physics simulator with real-time OpenGL rendering. It simulates gravitational interactions between celestial bodies using numerical integration and renders them with additive glow effects.
 
